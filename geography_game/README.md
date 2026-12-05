@@ -14,3 +14,4 @@ Search in files: grep [string] [file]
 Search in files with options: grep -n ',' [file]
 Replace content in files: sed 's/,/:/' team*
 Count values: wc [filename]
+Sort file contents: sort [filename]
