@@ -7,3 +7,6 @@ Kill:
 CTRL + C stops your process
 Rename, Move and Copy:
 Rename: mv [old_name] [new_name]
+Move: mv [file] [new_location]
+Copy for files: cp [original_name] [copy_name]
+Copy for directories: cp -r [original_name] [copy_name] 
