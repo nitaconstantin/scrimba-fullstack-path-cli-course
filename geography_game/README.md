@@ -12,3 +12,4 @@ Copy for files: cp [original_name] [copy_name]
 Copy for directories: cp -r [original_name] [copy_name] 
 Search in files: grep [string] [file]
 Search in files with options: grep -n ',' [file]
+Replace content in files: sed 's/,/:/' team*
